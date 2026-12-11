@@ -1,0 +1,102 @@
+/* ===========================================================
+   promo.js — 메모칸 혜택 코드 (2026-11-26 사용자 '그대로 진행해줘', 개발용 — 메모칸 출시 전에는 배포판에서 끈다)
+   · 대상: 하루칸 체험 중 · 평생 이용권 · 월/1년 이용권 사용 중 (폰 앱)
+   · 서버(Supabase 함수 hk-promo)가 구글 Play 에 구매를 직접 확인한 뒤에만 코드를 준다 — 가짜 결제 앱으로는 못 받는다
+     체험은 구매가 없어 기기 하나에 코드 하나(최대 31일). 같은 구매·같은 기기에는 늘 같은 코드
+   · 메모칸은 켤 때마다 이 코드로 서버에 다시 묻는다 → 환불·해지·만료가 그대로 반영된다
+   · [메모칸 받기]: Play 스토어 링크에 코드를 실어 연다(설치하면 메모칸이 처음 켤 때 자동 적용). [코드 복사]: 직접 넣을 때
+   · 일기·개인 정보는 보내지 않는다. 보내는 것: 구매 번호(구매 토큰)·상품 번호·무작위 기기 번호·체험 남은 날 수
+   기록: promo:view · promo:issue:<종류> · promo:fail:<이유> · promo:get_app · promo:copy
+   =========================================================== */
+import * as plus from './plus.js';
+import * as billing from './billing.js';
+import * as analytics from './analytics.js';
+import { t } from './i18n.js';
+import { isNative } from './native.js';
+
+export const ON = true;   // 메모칸 Play 공개(2026-12-11 확인) — 패치 114 로 켬 (사용자 2026-12-11 '메모칸 프로모션 코드까지 작업해서 조용한 패치로 배포')
+const API = 'https://bgnwwnowtzfobmirwtzu.supabase.co/functions/v1/hk-promo';
+const MEMOKAN = 'com.dalseongsoft.mynote';
+const K_CODE = 'hk.promoCode';
+
+/** 혜택 줄을 보여 줄 사람 */
+export function eligible() { return ON && isNative() && (plus.isPlus() || plus.inTrial()); }
+export function kindNow() { return plus.isLifetime() ? 'lifetime' : plus.isMonthly() ? 'sub' : plus.inTrial() ? 'trial' : null; }
+
+function devId() {
+  let d = null;
+  try { d = localStorage.getItem('hk.promoDev'); } catch { /* */ }
+  if (!d) {
+    const r = crypto.getRandomValues(new Uint8Array(16));
+    d = 'hk' + Array.from(r, (x) => x.toString(16).padStart(2, '0')).join('');
+    try { localStorage.setItem('hk.promoDev', d); } catch { /* */ }
+  }
+  return d;
+}
+function saved() { try { return JSON.parse(localStorage.getItem(K_CODE) || 'null'); } catch { return null; } }
+
+async function post(body) {
+  const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 20000);
+  try {
+    const r = await fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: ctl.signal });
+    return await r.json().catch(() => ({ ok: false, reason: 'server' }));
+  } catch { return { ok: false, reason: 'network' }; } finally { clearTimeout(to); }
+}
+
+/** 서버에서 코드 받기 */
+export async function request() {
+  const kind = kindNow();
+  if (!kind) return { ok: false, reason: 'not_eligible' };
+  let body;
+  if (kind === 'trial') body = { action: 'issue', kind, trialDays: plus.trialDaysLeft(), device: devId() };
+  else {
+    const pp = billing.promoPurchase(kind);
+    if (!pp) return { ok: false, reason: 'no_receipt' };
+    body = { action: 'issue', kind, productId: pp.productId, purchaseToken: pp.token, device: devId() };
+  }
+  const r = await post(body);
+  if (r.ok) { try { localStorage.setItem(K_CODE, JSON.stringify({ code: r.code, kind: r.kind, until: r.until || null, at: Date.now() })); } catch { /* */ } }
+  return r;
+}
+
+/** 공지의 [메모칸 받기] (패치 114): 혜택 대상이면 혜택 창(코드가 실린 링크), 아니면 Play 스토어 메모칸 페이지 */
+export const STORE_URL = `https://play.google.com/store/apps/details?id=${MEMOKAN}`;
+export async function getApp(from = 'notice') {
+  analytics.design('promo:notice_get:' + from + ':' + (eligible() ? 'perk' : 'store'));
+  if (eligible()) return open();
+  try { window.__hkOutAt = Date.now(); } catch { /* */ }
+  window.open(STORE_URL, '_blank');
+}
+export function storeUrl(code) {
+  return `https://play.google.com/store/apps/details?id=${MEMOKAN}&referrer=${encodeURIComponent('hkpromo=' + code)}`;
+}
+
+/** 설정 '메모칸 혜택' 창 */
+export async function open() {
+  const { openSheet, el, esc, toast } = await import('./ui.js');
+  analytics.design('promo:view');
+  try { (await import('./newbadge.js')).used('memokan'); } catch { /* NEW (패치 114) */ }
+  const kind = kindNow();
+  const head = kind === 'lifetime' ? t('평생 이용권이 있으면 메모칸도 평생 광고 없이 쓰고, 폰·PC 동기화도 쓸 수 있어요.')
+    : kind === 'sub' ? t('하루칸 플러스를 쓰는 동안 메모칸도 광고 없이 쓰고, 폰·PC 동기화도 쓸 수 있어요.')
+      : t('하루칸 체험이 남은 {n}일 동안 메모칸도 광고 없이 써 보세요.', { n: plus.trialDaysLeft() || 0 });
+  const box = el('div', { class: 'promo-box' });
+  const codeEl = el('div', { class: 'promo-code' }, esc(saved()?.code || '…'));
+  box.append(el('p', { class: 'promo-head' }, esc(head)), codeEl,
+    el('p', { class: 'promo-how' }, esc(t('아래 [메모칸 받기]로 설치하면 코드가 자동으로 들어가요. 이미 설치했다면 메모칸 위쪽의 [광고 없이 쓰기] 단추 › 하루칸 혜택에 코드를 넣어 주세요.'))));
+  let code = saved()?.code || null;
+  const items = [
+    { label: t('메모칸 받기'), icon: 'spark', onClick: () => { if (!code) return; analytics.design('promo:get_app'); try { window.__hkOutAt = Date.now(); } catch { /* */ } window.open(storeUrl(code), '_blank'); } },
+    { label: t('코드 복사'), icon: 'share', onClick: async () => { if (!code) return; analytics.design('promo:copy'); try { await navigator.clipboard.writeText(code); toast(t('코드를 복사했어요.')); } catch { toast(code); } } },
+  ];
+  openSheet({ center: true, title: t('메모칸 혜택'), content: box, items });
+  const r = await request();
+  if (r.ok) { code = r.code; codeEl.textContent = r.code; analytics.design('promo:issue:' + r.kind); return; }
+  analytics.design('promo:fail:' + (r.reason || 'unknown'));
+  codeEl.textContent = code || '—';
+  if (!code) {
+    toast(r.reason === 'network' ? t('인터넷에 연결한 뒤 다시 해 주세요.')
+      : r.reason === 'not_found' || r.reason === 'no_receipt' ? t('구매 정보를 확인하지 못했어요. 설정 › 하루칸 플러스에서 구매 복원을 한 뒤 다시 해 주세요.')
+        : t('지금은 코드를 받지 못했어요. 잠시 뒤 다시 해 주세요.'));
+  }
+}
