@@ -127,10 +127,10 @@
      "listTitle": "Year-end perk · A Memokan gift for subscribers and lifetime members"
     },
     "ja": {
-     "title": "2026年、\n一緒にいてくれてありがとう",
+     "title": "2026年、\n一緒に過ごしてくれてありがとうございます",
      "chip": "年末特典 · 1月10日まで",
      "sub": "サブスク・買い切り会員の皆さまへの贈り物",
-     "body": "PC・タブレット・スマホで使えるMemokanを広告なしで、端末間の同期まで一緒にどうぞ。",
+     "body": "PC・タブレット・スマホで使えるMemokanを、広告なし・端末間の同期つきでお使いいただけます。",
      "devices": [
       "スマホ",
       "タブレット",
@@ -138,7 +138,7 @@
      ],
      "button": "Memokan特典を受け取る",
      "items": [
-      "サブスク・買い切り会員の皆さまへの贈り物 — PC・タブレット・スマホで使えるMemokanを広告なしで、端末間の同期まで一緒にどうぞ。",
+      "サブスク・買い切り会員の皆さまへの贈り物 — PC・タブレット・スマホで使えるMemokanを、広告なし・端末間の同期つきでお使いいただけます。",
       "［Memokan特典を受け取る］をタップすると、特典コードが自動で入ります。",
       "年末特典 · 1月10日まで"
      ],
@@ -148,7 +148,7 @@
      "title": "感谢你\n陪我们走过2026年",
      "chip": "年末福利 · 截至1月10日",
      "sub": "送给订阅和终身会员的礼物",
-     "body": "在电脑、平板和手机上都能用的 Memokan，无广告，还能在设备间同步。",
+     "body": "电脑、平板、手机都能用的 Memokan，现在可以无广告使用，还能在设备间同步。",
      "devices": [
       "手机",
       "平板",
@@ -156,7 +156,7 @@
      ],
      "button": "领取 Memokan 福利",
      "items": [
-      "送给订阅和终身会员的礼物 — 在电脑、平板和手机上都能用的 Memokan，无广告，还能在设备间同步。",
+      "送给订阅和终身会员的礼物 — 电脑、平板、手机都能用的 Memokan，现在可以无广告使用，还能在设备间同步。",
       "点［领取 Memokan 福利］，福利代码会自动填入。",
       "年末福利 · 截至1月10日"
      ],
@@ -164,7 +164,7 @@
     },
     "es": {
      "title": "Gracias por\nacompañarnos en 2026",
-     "chip": "Ventaja de fin de año · hasta el 10 de enero",
+     "chip": "Beneficio de fin de año · hasta el 10 de enero",
      "sub": "Un regalo para suscriptores y miembros de por vida",
      "body": "Usa Memokan en PC, tableta y móvil sin anuncios y con sincronización entre dispositivos.",
      "devices": [
@@ -172,13 +172,13 @@
       "Tableta",
       "PC"
      ],
-     "button": "Obtener mi ventaja Memokan",
+     "button": "Obtener mi beneficio de Memokan",
      "items": [
       "Un regalo para suscriptores y miembros de por vida — Usa Memokan en PC, tableta y móvil sin anuncios y con sincronización entre dispositivos.",
-      "Toca [Obtener mi ventaja Memokan] y tu código se añade solo.",
-      "Ventaja de fin de año · hasta el 10 de enero"
+      "Toca [Obtener mi beneficio de Memokan] y tu código se añade solo.",
+      "Beneficio de fin de año · hasta el 10 de enero"
      ],
-     "listTitle": "Ventaja de fin de año · Memokan de regalo para suscriptores y miembros de por vida"
+     "listTitle": "Beneficio de fin de año · Memokan de regalo para suscriptores y miembros de por vida"
     },
     "pt": {
      "title": "Obrigado por\nestar com a gente em 2026",
@@ -190,10 +190,10 @@
       "Tablet",
       "PC"
      ],
-     "button": "Pegar meu benefício Memokan",
+     "button": "Resgatar meu benefício Memokan",
      "items": [
       "Um presente para assinantes e membros vitalícios — Use o Memokan no PC, tablet e celular, sem anúncios e com sincronização entre aparelhos.",
-      "Toque em [Pegar meu benefício Memokan] e o código entra sozinho.",
+      "Toque em [Resgatar meu benefício Memokan] e o código entra sozinho.",
       "Benefício de fim de ano · até 10 de janeiro"
      ],
      "listTitle": "Benefício de fim de ano · Memokan de presente para assinantes e membros vitalícios"
@@ -201,7 +201,7 @@
     "th": {
      "title": "ขอบคุณที่อยู่ด้วยกัน\nตลอดปี 2026",
      "chip": "สิทธิพิเศษส่งท้ายปี · ถึง 10 ม.ค.",
-     "sub": "ของขวัญสำหรับสมาชิกแบบสมัครและแบบตลอดชีพ",
+     "sub": "ของขวัญสำหรับผู้สมัครสมาชิกและสมาชิกตลอดชีพ",
      "body": "ใช้ Memokan บน PC แท็บเล็ต และมือถือ แบบไม่มีโฆษณา พร้อมซิงค์ข้ามอุปกรณ์",
      "devices": [
       "มือถือ",
@@ -210,29 +210,29 @@
      ],
      "button": "รับสิทธิพิเศษ Memokan",
      "items": [
-      "ของขวัญสำหรับสมาชิกแบบสมัครและแบบตลอดชีพ — ใช้ Memokan บน PC แท็บเล็ต และมือถือ แบบไม่มีโฆษณา พร้อมซิงค์ข้ามอุปกรณ์",
+      "ของขวัญสำหรับผู้สมัครสมาชิกและสมาชิกตลอดชีพ — ใช้ Memokan บน PC แท็บเล็ต และมือถือ แบบไม่มีโฆษณา พร้อมซิงค์ข้ามอุปกรณ์",
       "แตะ [รับสิทธิพิเศษ Memokan] แล้วโค้ดสิทธิพิเศษจะใส่ให้อัตโนมัติ",
       "สิทธิพิเศษส่งท้ายปี · ถึง 10 ม.ค."
      ],
-     "listTitle": "สิทธิพิเศษส่งท้ายปี · ของขวัญ Memokan สำหรับสมาชิก"
+     "listTitle": "สิทธิพิเศษส่งท้ายปี · ของขวัญ Memokan สำหรับผู้สมัครสมาชิกและสมาชิกตลอดชีพ"
     },
     "ar": {
      "title": "شكرًا لأنك كنت معنا\nطوال عام 2026",
-     "chip": "ميزة نهاية العام · حتى 10 يناير",
-     "sub": "هدية للمشتركين وأعضاء مدى الحياة",
+     "chip": "مكافأة نهاية العام · حتى 10 يناير",
+     "sub": "هدية للمشتركين والأعضاء مدى الحياة",
      "body": "استخدم Memokan على الكمبيوتر والجهاز اللوحي والهاتف بدون إعلانات، مع المزامنة بين أجهزتك.",
      "devices": [
       "الهاتف",
       "الجهاز اللوحي",
       "الكمبيوتر"
      ],
-     "button": "احصل على ميزة Memokan",
+     "button": "احصل على مكافأة Memokan",
      "items": [
-      "هدية للمشتركين وأعضاء مدى الحياة — استخدم Memokan على الكمبيوتر والجهاز اللوحي والهاتف بدون إعلانات، مع المزامنة بين أجهزتك.",
-      "اضغط [احصل على ميزة Memokan] وسيُضاف رمز الميزة تلقائيًا.",
-      "ميزة نهاية العام · حتى 10 يناير"
+      "هدية للمشتركين والأعضاء مدى الحياة — استخدم Memokan على الكمبيوتر والجهاز اللوحي والهاتف بدون إعلانات، مع المزامنة بين أجهزتك.",
+      "اضغط [احصل على مكافأة Memokan] وسيُضاف رمز المكافأة تلقائيًا.",
+      "مكافأة نهاية العام · حتى 10 يناير"
      ],
-     "listTitle": "ميزة نهاية العام · هدية Memokan للمشتركين وأعضاء مدى الحياة"
+     "listTitle": "مكافأة نهاية العام · هدية Memokan للمشتركين والأعضاء مدى الحياة"
     },
     "tr": {
      "title": "2026’yı bizimle\ngeçirdiğin için teşekkürler",
@@ -255,7 +255,7 @@
     "de": {
      "title": "Danke, dass du\n2026 mit uns warst",
      "chip": "Jahresend-Vorteil · bis 10. Januar",
-     "sub": "Ein Geschenk für Abonnenten und lebenslange Mitglieder",
+     "sub": "Ein Geschenk für Abonnenten und Lifetime-Mitglieder",
      "body": "Nutze Memokan auf PC, Tablet und Handy – werbefrei und mit Sync zwischen deinen Geräten.",
      "devices": [
       "Handy",
@@ -264,11 +264,11 @@
      ],
      "button": "Memokan-Vorteil holen",
      "items": [
-      "Ein Geschenk für Abonnenten und lebenslange Mitglieder — Nutze Memokan auf PC, Tablet und Handy – werbefrei und mit Sync zwischen deinen Geräten.",
+      "Ein Geschenk für Abonnenten und Lifetime-Mitglieder — Nutze Memokan auf PC, Tablet und Handy – werbefrei und mit Sync zwischen deinen Geräten.",
       "Tippe auf [Memokan-Vorteil holen], dann wird dein Code automatisch eingetragen.",
       "Jahresend-Vorteil · bis 10. Januar"
      ],
-     "listTitle": "Jahresend-Vorteil · Memokan als Geschenk für Abonnenten und lebenslange Mitglieder"
+     "listTitle": "Jahresend-Vorteil · Memokan als Geschenk für Abonnenten und Lifetime-Mitglieder"
     },
     "fr": {
      "title": "Merci d’avoir passé\n2026 avec nous",
@@ -304,10 +304,10 @@
       "Tik op [Mijn Memokan-voordeel ophalen] en je code wordt vanzelf ingevuld.",
       "Eindejaarsvoordeel · tot 10 januari"
      ],
-     "listTitle": "Eindejaarsvoordeel · Memokan cadeau voor abonnees en levenslange leden"
+     "listTitle": "Eindejaarsvoordeel · Memokan als cadeau voor abonnees en levenslange leden"
     },
     "pl": {
-     "title": "Dziękujemy, że byłeś\nz nami w 2026 roku",
+     "title": "Dziękujemy za\nwspólny rok 2026",
      "chip": "Bonus na koniec roku · do 10 stycznia",
      "sub": "Prezent dla subskrybentów i członków dożywotnich",
      "body": "Korzystaj z Memokan na komputerze, tablecie i telefonie bez reklam, z synchronizacją między urządzeniami.",
@@ -326,8 +326,8 @@
     },
     "ro": {
      "title": "Mulțumim că ai fost\ncu noi în 2026",
-     "chip": "Beneficiu de final de an · până pe 10 ianuarie",
-     "sub": "Un cadou pentru abonați și membrii pe viață",
+     "chip": "Beneficiu de final de an · până la 10 ianuarie",
+     "sub": "Un cadou pentru abonați și membri pe viață",
      "body": "Folosește Memokan pe PC, tabletă și telefon, fără reclame și sincronizat între dispozitive.",
      "devices": [
       "Telefon",
@@ -336,11 +336,11 @@
      ],
      "button": "Obține beneficiul Memokan",
      "items": [
-      "Un cadou pentru abonați și membrii pe viață — Folosește Memokan pe PC, tabletă și telefon, fără reclame și sincronizat între dispozitive.",
+      "Un cadou pentru abonați și membri pe viață — Folosește Memokan pe PC, tabletă și telefon, fără reclame și sincronizat între dispozitive.",
       "Atinge [Obține beneficiul Memokan], iar codul se adaugă singur.",
-      "Beneficiu de final de an · până pe 10 ianuarie"
+      "Beneficiu de final de an · până la 10 ianuarie"
      ],
-     "listTitle": "Beneficiu de final de an · Memokan cadou pentru abonați și membrii pe viață"
+     "listTitle": "Beneficiu de final de an · Memokan cadou pentru abonați și membri pe viață"
     }
    }
   }
