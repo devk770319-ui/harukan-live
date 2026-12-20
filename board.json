@@ -1,348 +1,736 @@
 {
- "v": 1,
- "items": [
-  {
-   "id": "ye2026-memokan",
-   "date": "2026-12-14",
-   "start": "2026-12-14T00:00:00+09:00",
-   "end": "2027-01-10T23:59:59+09:00",
-   "who": [
-    "sub",
-    "lifetime"
-   ],
-   "list": true,
-   "action": "memokan",
-   "popup": {
-    "design": 1,
-    "designBy": {
-     "MX": 2,
-     "BR": 2,
-     "AR": 2,
-     "CL": 2,
-     "CO": 2,
-     "PE": 2,
-     "VE": 2,
-     "EC": 2,
-     "GT": 2,
-     "BO": 2,
-     "DO": 2,
-     "PY": 2,
-     "UY": 2,
-     "CR": 2,
-     "PA": 2,
-     "SV": 2,
-     "HN": 2,
-     "NI": 2,
-     "PR": 2,
-     "CU": 2,
-     "ES": 2,
-     "PT": 2,
-     "DE": 2,
-     "FR": 2,
-     "NL": 2,
-     "PL": 2,
-     "IT": 2,
-     "BE": 2,
-     "AT": 2,
-     "CH": 2,
-     "IE": 2,
-     "GB": 2,
-     "RO": 2,
-     "HU": 2,
-     "CZ": 2,
-     "SK": 2,
-     "SE": 2,
-     "NO": 2,
-     "DK": 2,
-     "FI": 2,
-     "GR": 2,
-     "HR": 2,
-     "SI": 2,
-     "LT": 2,
-     "LV": 2,
-     "EE": 2,
-     "LU": 2,
-     "TR": 4,
-     "SA": 4,
-     "AE": 4,
-     "EG": 4,
-     "QA": 4,
-     "KW": 4,
-     "BH": 4,
-     "OM": 4,
-     "JO": 4,
-     "LB": 4,
-     "MA": 4,
-     "DZ": 4,
-     "TN": 4,
-     "IQ": 4,
-     "LY": 4,
-     "YE": 4,
-     "SY": 4,
-     "SD": 4,
-     "PS": 4,
-     "MR": 4,
-     "KR": 5,
-     "JP": 5
+  "v": 1,
+  "items": [
+    {
+      "id": "ye2026-memokan",
+      "date": "2026-12-14",
+      "start": "2026-12-14T00:00:00+09:00",
+      "end": "2027-01-10T23:59:59+09:00",
+      "who": [
+        "sub",
+        "lifetime"
+      ],
+      "list": true,
+      "action": "memokan",
+      "popup": {
+        "design": 1,
+        "designBy": {
+          "MX": 2,
+          "BR": 2,
+          "AR": 2,
+          "CL": 2,
+          "CO": 2,
+          "PE": 2,
+          "VE": 2,
+          "EC": 2,
+          "GT": 2,
+          "BO": 2,
+          "DO": 2,
+          "PY": 2,
+          "UY": 2,
+          "CR": 2,
+          "PA": 2,
+          "SV": 2,
+          "HN": 2,
+          "NI": 2,
+          "PR": 2,
+          "CU": 2,
+          "ES": 2,
+          "PT": 2,
+          "DE": 2,
+          "FR": 2,
+          "NL": 2,
+          "PL": 2,
+          "IT": 2,
+          "BE": 2,
+          "AT": 2,
+          "CH": 2,
+          "IE": 2,
+          "GB": 2,
+          "RO": 2,
+          "HU": 2,
+          "CZ": 2,
+          "SK": 2,
+          "SE": 2,
+          "NO": 2,
+          "DK": 2,
+          "FI": 2,
+          "GR": 2,
+          "HR": 2,
+          "SI": 2,
+          "LT": 2,
+          "LV": 2,
+          "EE": 2,
+          "LU": 2,
+          "TR": 4,
+          "SA": 4,
+          "AE": 4,
+          "EG": 4,
+          "QA": 4,
+          "KW": 4,
+          "BH": 4,
+          "OM": 4,
+          "JO": 4,
+          "LB": 4,
+          "MA": 4,
+          "DZ": 4,
+          "TN": 4,
+          "IQ": 4,
+          "LY": 4,
+          "YE": 4,
+          "SY": 4,
+          "SD": 4,
+          "PS": 4,
+          "MR": 4,
+          "KR": 5,
+          "JP": 5
+        },
+        "every": 24,
+        "max": 5,
+        "newDays": 1
+      },
+      "text": {
+        "ko": {
+          "title": "2026년 한 해,\n함께해 주셔서 고마워요",
+          "chip": "연말 혜택 · 1월 10일까지",
+          "sub": "구독·평생 회원께 드리는 선물",
+          "body": "PC·태블릿·모바일 어디서나 쓰는 메모칸을 광고 없이, 기기끼리 동기화까지 함께 쓰세요.",
+          "devices": [
+            "모바일",
+            "태블릿",
+            "PC"
+          ],
+          "button": "메모칸 혜택 받기",
+          "items": [
+            "구독·평생 회원께 드리는 선물 — PC·태블릿·모바일 어디서나 쓰는 메모칸을 광고 없이, 기기끼리 동기화까지 함께 쓰세요.",
+            "[메모칸 혜택 받기]를 누르면 혜택 코드가 자동으로 들어가요.",
+            "연말 혜택 · 1월 10일까지"
+          ],
+          "listTitle": "연말 혜택 · 구독·평생 회원께 드리는 메모칸 선물"
+        },
+        "en": {
+          "title": "Thank you for\nspending 2026 with us",
+          "chip": "Year-end perk · until Jan 10",
+          "sub": "A gift for subscribers and lifetime members",
+          "body": "Use Memokan on PC, tablet and phone, ad-free and synced across your devices.",
+          "devices": [
+            "Phone",
+            "Tablet",
+            "PC"
+          ],
+          "button": "Get my Memokan perk",
+          "items": [
+            "A gift for subscribers and lifetime members — Use Memokan on PC, tablet and phone, ad-free and synced across your devices.",
+            "Tap [Get my Memokan perk] and your perk code is added automatically.",
+            "Year-end perk · until Jan 10"
+          ],
+          "listTitle": "Year-end perk · A Memokan gift for subscribers and lifetime members"
+        },
+        "ja": {
+          "title": "2026年、\n一年間ありがとうございました",
+          "chip": "年末特典 · 1月10日まで",
+          "sub": "サブスク・買い切り会員の皆さまへの贈り物",
+          "body": "PC・タブレット・スマホで使えるMemokanを、広告なし・端末間の同期つきでお使いいただけます。",
+          "devices": [
+            "スマホ",
+            "タブレット",
+            "PC"
+          ],
+          "button": "Memokan特典を受け取る",
+          "items": [
+            "サブスク・買い切り会員の皆さまへの贈り物 — PC・タブレット・スマホで使えるMemokanを、広告なし・端末間の同期つきでお使いいただけます。",
+            "［Memokan特典を受け取る］をタップすると、特典コードが自動で入ります。",
+            "年末特典 · 1月10日まで"
+          ],
+          "listTitle": "年末特典 · サブスク・買い切り会員へのMemokanの贈り物"
+        },
+        "zh": {
+          "title": "感谢你\n陪我们走过2026年",
+          "chip": "年末福利 · 截至1月10日",
+          "sub": "送给订阅和终身会员的礼物",
+          "body": "电脑、平板、手机都能用的 Memokan，现在可以无广告使用，还能在设备间同步。",
+          "devices": [
+            "手机",
+            "平板",
+            "电脑"
+          ],
+          "button": "领取 Memokan 福利",
+          "items": [
+            "送给订阅和终身会员的礼物 — 电脑、平板、手机都能用的 Memokan，现在可以无广告使用，还能在设备间同步。",
+            "点［领取 Memokan 福利］，福利代码会自动填入。",
+            "年末福利 · 截至1月10日"
+          ],
+          "listTitle": "年末福利 · 送给订阅和终身会员的 Memokan 礼物"
+        },
+        "es": {
+          "title": "Gracias por\nacompañarnos en 2026",
+          "chip": "Beneficio de fin de año · hasta el 10 de enero",
+          "sub": "Un regalo para suscriptores y miembros de por vida",
+          "body": "Usa Memokan en PC, tableta y móvil sin anuncios y con sincronización entre dispositivos.",
+          "devices": [
+            "Móvil",
+            "Tableta",
+            "PC"
+          ],
+          "button": "Obtener mi beneficio de Memokan",
+          "items": [
+            "Un regalo para suscriptores y miembros de por vida — Usa Memokan en PC, tableta y móvil sin anuncios y con sincronización entre dispositivos.",
+            "Toca [Obtener mi beneficio de Memokan] y tu código se añade solo.",
+            "Beneficio de fin de año · hasta el 10 de enero"
+          ],
+          "listTitle": "Beneficio de fin de año · Memokan de regalo para suscriptores y miembros de por vida"
+        },
+        "pt": {
+          "title": "Obrigado por\nestar com a gente em 2026",
+          "chip": "Benefício de fim de ano · até 10 de janeiro",
+          "sub": "Um presente para assinantes e membros vitalícios",
+          "body": "Use o Memokan no PC, tablet e celular, sem anúncios e com sincronização entre aparelhos.",
+          "devices": [
+            "Celular",
+            "Tablet",
+            "PC"
+          ],
+          "button": "Resgatar meu benefício Memokan",
+          "items": [
+            "Um presente para assinantes e membros vitalícios — Use o Memokan no PC, tablet e celular, sem anúncios e com sincronização entre aparelhos.",
+            "Toque em [Resgatar meu benefício Memokan] e o código entra sozinho.",
+            "Benefício de fim de ano · até 10 de janeiro"
+          ],
+          "listTitle": "Benefício de fim de ano · Memokan de presente para assinantes e membros vitalícios"
+        },
+        "th": {
+          "title": "ขอบคุณที่อยู่ด้วยกัน\nตลอดปี 2026",
+          "chip": "สิทธิพิเศษส่งท้ายปี · ถึง 10 ม.ค.",
+          "sub": "ของขวัญสำหรับผู้สมัครสมาชิกและสมาชิกตลอดชีพ",
+          "body": "ใช้ Memokan บน PC แท็บเล็ต และมือถือ แบบไม่มีโฆษณา พร้อมซิงค์ข้ามอุปกรณ์",
+          "devices": [
+            "มือถือ",
+            "แท็บเล็ต",
+            "PC"
+          ],
+          "button": "รับสิทธิพิเศษ Memokan",
+          "items": [
+            "ของขวัญสำหรับผู้สมัครสมาชิกและสมาชิกตลอดชีพ — ใช้ Memokan บน PC แท็บเล็ต และมือถือ แบบไม่มีโฆษณา พร้อมซิงค์ข้ามอุปกรณ์",
+            "แตะ [รับสิทธิพิเศษ Memokan] แล้วโค้ดสิทธิพิเศษจะใส่ให้อัตโนมัติ",
+            "สิทธิพิเศษส่งท้ายปี · ถึง 10 ม.ค."
+          ],
+          "listTitle": "สิทธิพิเศษส่งท้ายปี · ของขวัญ Memokan สำหรับผู้สมัครสมาชิกและสมาชิกตลอดชีพ"
+        },
+        "ar": {
+          "title": "شكرًا لأنك كنت معنا\nطوال عام 2026",
+          "chip": "مكافأة نهاية العام · حتى 10 يناير",
+          "sub": "هدية للمشتركين والأعضاء مدى الحياة",
+          "body": "استخدم Memokan على الكمبيوتر والجهاز اللوحي والهاتف بدون إعلانات، مع المزامنة بين أجهزتك.",
+          "devices": [
+            "الهاتف",
+            "الجهاز اللوحي",
+            "الكمبيوتر"
+          ],
+          "button": "احصل على مكافأة Memokan",
+          "items": [
+            "هدية للمشتركين والأعضاء مدى الحياة — استخدم Memokan على الكمبيوتر والجهاز اللوحي والهاتف بدون إعلانات، مع المزامنة بين أجهزتك.",
+            "اضغط [احصل على مكافأة Memokan] وسيُضاف رمز المكافأة تلقائيًا.",
+            "مكافأة نهاية العام · حتى 10 يناير"
+          ],
+          "listTitle": "مكافأة نهاية العام · هدية Memokan للمشتركين والأعضاء مدى الحياة"
+        },
+        "tr": {
+          "title": "2026’yı bizimle\ngeçirdiğin için teşekkürler",
+          "chip": "Yıl sonu avantajı · 10 Ocak’a kadar",
+          "sub": "Aboneler ve ömür boyu üyeler için bir hediye",
+          "body": "Memokan’ı PC, tablet ve telefonda reklamsız, cihazlar arası eşitlemeyle kullan.",
+          "devices": [
+            "Telefon",
+            "Tablet",
+            "PC"
+          ],
+          "button": "Memokan avantajımı al",
+          "items": [
+            "Aboneler ve ömür boyu üyeler için bir hediye — Memokan’ı PC, tablet ve telefonda reklamsız, cihazlar arası eşitlemeyle kullan.",
+            "[Memokan avantajımı al]’a dokun; avantaj kodun kendiliğinden girilir.",
+            "Yıl sonu avantajı · 10 Ocak’a kadar"
+          ],
+          "listTitle": "Yıl sonu avantajı · Abonelere ve ömür boyu üyelere Memokan hediyesi"
+        },
+        "de": {
+          "title": "Danke, dass du\n2026 mit uns warst",
+          "chip": "Jahresend-Vorteil · bis 10. Januar",
+          "sub": "Ein Geschenk für Abonnenten und Lifetime-Mitglieder",
+          "body": "Nutze Memokan auf PC, Tablet und Handy – werbefrei und mit Sync zwischen deinen Geräten.",
+          "devices": [
+            "Handy",
+            "Tablet",
+            "PC"
+          ],
+          "button": "Memokan-Vorteil holen",
+          "items": [
+            "Ein Geschenk für Abonnenten und Lifetime-Mitglieder — Nutze Memokan auf PC, Tablet und Handy – werbefrei und mit Sync zwischen deinen Geräten.",
+            "Tippe auf [Memokan-Vorteil holen], dann wird dein Code automatisch eingetragen.",
+            "Jahresend-Vorteil · bis 10. Januar"
+          ],
+          "listTitle": "Jahresend-Vorteil · Memokan als Geschenk für Abonnenten und Lifetime-Mitglieder"
+        },
+        "fr": {
+          "title": "Merci d’avoir passé\n2026 avec nous",
+          "chip": "Avantage de fin d’année · jusqu’au 10 janvier",
+          "sub": "Un cadeau pour les abonnés et les membres à vie",
+          "body": "Utilisez Memokan sur PC, tablette et téléphone, sans publicité et synchronisé entre vos appareils.",
+          "devices": [
+            "Téléphone",
+            "Tablette",
+            "PC"
+          ],
+          "button": "Obtenir mon avantage Memokan",
+          "items": [
+            "Un cadeau pour les abonnés et les membres à vie — Utilisez Memokan sur PC, tablette et téléphone, sans publicité et synchronisé entre vos appareils.",
+            "Touchez [Obtenir mon avantage Memokan] : votre code s’ajoute tout seul.",
+            "Avantage de fin d’année · jusqu’au 10 janvier"
+          ],
+          "listTitle": "Avantage de fin d’année · Memokan offert aux abonnés et membres à vie"
+        },
+        "nl": {
+          "title": "Bedankt dat je\n2026 met ons doorbracht",
+          "chip": "Eindejaarsvoordeel · tot 10 januari",
+          "sub": "Een cadeau voor abonnees en levenslange leden",
+          "body": "Gebruik Memokan op pc, tablet en telefoon, zonder advertenties en gesynchroniseerd tussen je apparaten.",
+          "devices": [
+            "Telefoon",
+            "Tablet",
+            "Pc"
+          ],
+          "button": "Mijn Memokan-voordeel ophalen",
+          "items": [
+            "Een cadeau voor abonnees en levenslange leden — Gebruik Memokan op pc, tablet en telefoon, zonder advertenties en gesynchroniseerd tussen je apparaten.",
+            "Tik op [Mijn Memokan-voordeel ophalen] en je code wordt vanzelf ingevuld.",
+            "Eindejaarsvoordeel · tot 10 januari"
+          ],
+          "listTitle": "Eindejaarsvoordeel · Memokan als cadeau voor abonnees en levenslange leden"
+        },
+        "pl": {
+          "title": "Dziękujemy za\nwspólny rok 2026",
+          "chip": "Bonus na koniec roku · do 10 stycznia",
+          "sub": "Prezent dla subskrybentów i członków dożywotnich",
+          "body": "Korzystaj z Memokan na komputerze, tablecie i telefonie bez reklam, z synchronizacją między urządzeniami.",
+          "devices": [
+            "Telefon",
+            "Tablet",
+            "Komputer"
+          ],
+          "button": "Odbierz bonus Memokan",
+          "items": [
+            "Prezent dla subskrybentów i członków dożywotnich — Korzystaj z Memokan na komputerze, tablecie i telefonie bez reklam, z synchronizacją między urządzeniami.",
+            "Stuknij [Odbierz bonus Memokan], a kod wpisze się sam.",
+            "Bonus na koniec roku · do 10 stycznia"
+          ],
+          "listTitle": "Bonus na koniec roku · Memokan w prezencie dla subskrybentów i członków dożywotnich"
+        },
+        "ro": {
+          "title": "Mulțumim că ai fost\ncu noi în 2026",
+          "chip": "Beneficiu de final de an · până la 10 ianuarie",
+          "sub": "Un cadou pentru abonați și membri pe viață",
+          "body": "Folosește Memokan pe PC, tabletă și telefon, fără reclame și sincronizat între dispozitive.",
+          "devices": [
+            "Telefon",
+            "Tabletă",
+            "PC"
+          ],
+          "button": "Obține beneficiul Memokan",
+          "items": [
+            "Un cadou pentru abonați și membri pe viață — Folosește Memokan pe PC, tabletă și telefon, fără reclame și sincronizat între dispozitive.",
+            "Atinge [Obține beneficiul Memokan], iar codul se adaugă singur.",
+            "Beneficiu de final de an · până la 10 ianuarie"
+          ],
+          "listTitle": "Beneficiu de final de an · Memokan cadou pentru abonați și membri pe viață"
+        }
+      }
     },
-    "every": 24,
-    "max": 5,
-    "newDays": 1
-   },
-   "text": {
-    "ko": {
-     "title": "2026년 한 해,\n함께해 주셔서 고마워요",
-     "chip": "연말 혜택 · 1월 10일까지",
-     "sub": "구독·평생 회원께 드리는 선물",
-     "body": "PC·태블릿·모바일 어디서나 쓰는 메모칸을 광고 없이, 기기끼리 동기화까지 함께 쓰세요.",
-     "devices": [
-      "모바일",
-      "태블릿",
-      "PC"
-     ],
-     "button": "메모칸 혜택 받기",
-     "items": [
-      "구독·평생 회원께 드리는 선물 — PC·태블릿·모바일 어디서나 쓰는 메모칸을 광고 없이, 기기끼리 동기화까지 함께 쓰세요.",
-      "[메모칸 혜택 받기]를 누르면 혜택 코드가 자동으로 들어가요.",
-      "연말 혜택 · 1월 10일까지"
-     ],
-     "listTitle": "연말 혜택 · 구독·평생 회원께 드리는 메모칸 선물"
+    {
+      "id": "fp2027-free",
+      "date": "2026-12-21",
+      "start": "2026-12-21T07:38:24+09:00",
+      "end": "2027-02-28T23:59:59+09:00",
+      "who": [
+        "freepass"
+      ],
+      "list": true,
+      "action": "plus",
+      "popup": {
+        "design": 4,
+        "every": 48,
+        "max": 3,
+        "newDays": 1
+      },
+      "text": {
+        "ko": {
+          "title": "2월 28일까지\n하루칸 플러스 무료",
+          "chip": "새해 선물 · 2월 28일까지",
+          "sub": "광고 없이, 모든 기능을",
+          "body": "그림·사진 묶음·무음 카메라·습관·PDF 저장까지 플러스 기능을 모두 쓰실 수 있어요. 따로 신청할 것도, 결제도 없어요.",
+          "button": "플러스 기능 보기",
+          "items": [
+            "그림·사진 묶음·무음 카메라·습관·PDF 저장까지 플러스 기능을 모두 쓰실 수 있어요. 따로 신청할 것도, 결제도 없어요.",
+            "2월 28일이 지나면 무료 기능으로 돌아가요. 그동안 쓴 일기와 만든 것은 그대로 남아요.",
+            "새해 선물 · 2월 28일까지"
+          ],
+          "listTitle": "새해 선물 · 2월 28일까지 하루칸 플러스 무료"
+        },
+        "en": {
+          "title": "Harukan Plus is free\nuntil Feb 28",
+          "chip": "New Year gift · until Feb 28",
+          "sub": "No ads, every feature",
+          "body": "Drawing, photo collages, silent camera, habits, PDF export — every Plus feature is yours. Nothing to sign up for, nothing to pay.",
+          "button": "See Plus features",
+          "items": [
+            "Drawing, photo collages, silent camera, habits, PDF export — every Plus feature is yours. Nothing to sign up for, nothing to pay.",
+            "After Feb 28 you go back to the free features. Your diaries and everything you made stay.",
+            "New Year gift · until Feb 28"
+          ],
+          "listTitle": "New Year gift · Harukan Plus free until Feb 28"
+        },
+        "ja": {
+          "title": "2月28日まで\nハルカン プラスが無料",
+          "chip": "新年の贈り物 · 2月28日まで",
+          "sub": "広告なしで、すべての機能を",
+          "body": "お絵かき・写真まとめ・無音カメラ・習慣・PDF保存まで、プラス機能をすべて使えます。申し込みも支払いも不要です。",
+          "button": "プラス機能を見る",
+          "items": [
+            "お絵かき・写真まとめ・無音カメラ・習慣・PDF保存まで、プラス機能をすべて使えます。申し込みも支払いも不要です。",
+            "2月28日を過ぎると無料機能に戻ります。書いた日記や作ったものはそのまま残ります。",
+            "新年の贈り物 · 2月28日まで"
+          ],
+          "listTitle": "新年の贈り物 · 2月28日までハルカン プラス無料"
+        },
+        "zh": {
+          "title": "2月28日前\nHarukan Plus 免费",
+          "chip": "新年礼物 · 截至2月28日",
+          "sub": "无广告，全部功能",
+          "body": "绘画、照片拼贴、静音相机、习惯、PDF 导出等全部 Plus 功能都能用。无需申请，也无需付款。",
+          "button": "查看 Plus 功能",
+          "items": [
+            "绘画、照片拼贴、静音相机、习惯、PDF 导出等全部 Plus 功能都能用。无需申请，也无需付款。",
+            "2月28日之后恢复为免费功能，写下的日记和创建的内容都会保留。",
+            "新年礼物 · 截至2月28日"
+          ],
+          "listTitle": "新年礼物 · 2月28日前 Harukan Plus 免费"
+        },
+        "es": {
+          "title": "Harukan Plus gratis\nhasta el 28 de febrero",
+          "chip": "Regalo de Año Nuevo · hasta el 28 de febrero",
+          "sub": "Sin anuncios, todas las funciones",
+          "body": "Dibujo, collages de fotos, cámara silenciosa, hábitos, exportar a PDF: todas las funciones Plus son tuyas. Sin registros ni pagos.",
+          "button": "Ver funciones Plus",
+          "items": [
+            "Dibujo, collages de fotos, cámara silenciosa, hábitos, exportar a PDF: todas las funciones Plus son tuyas. Sin registros ni pagos.",
+            "Después del 28 de febrero vuelves a las funciones gratuitas. Tus diarios y todo lo que creaste se quedan.",
+            "Regalo de Año Nuevo · hasta el 28 de febrero"
+          ],
+          "listTitle": "Regalo de Año Nuevo · Harukan Plus gratis hasta el 28 de febrero"
+        },
+        "pt": {
+          "title": "Harukan Plus grátis\naté 28 de fevereiro",
+          "chip": "Presente de Ano Novo · até 28 de fevereiro",
+          "sub": "Sem anúncios, todos os recursos",
+          "body": "Desenho, colagens de fotos, câmera silenciosa, hábitos, exportar PDF: todos os recursos Plus são seus. Sem cadastro e sem pagamento.",
+          "button": "Ver recursos Plus",
+          "items": [
+            "Desenho, colagens de fotos, câmera silenciosa, hábitos, exportar PDF: todos os recursos Plus são seus. Sem cadastro e sem pagamento.",
+            "Depois de 28 de fevereiro você volta aos recursos gratuitos. Seus diários e tudo o que criou continuam.",
+            "Presente de Ano Novo · até 28 de fevereiro"
+          ],
+          "listTitle": "Presente de Ano Novo · Harukan Plus grátis até 28 de fevereiro"
+        },
+        "th": {
+          "title": "ใช้ Harukan Plus ฟรี\nถึง 28 ก.พ.",
+          "chip": "ของขวัญปีใหม่ · ถึง 28 ก.พ.",
+          "sub": "ไม่มีโฆษณา ใช้ได้ทุกฟีเจอร์",
+          "body": "วาดรูป ภาพคอลลาจ กล้องเงียบ นิสัย ส่งออก PDF — ใช้ฟีเจอร์ Plus ได้ทั้งหมด ไม่ต้องสมัครและไม่ต้องจ่าย",
+          "button": "ดูฟีเจอร์ Plus",
+          "items": [
+            "วาดรูป ภาพคอลลาจ กล้องเงียบ นิสัย ส่งออก PDF — ใช้ฟีเจอร์ Plus ได้ทั้งหมด ไม่ต้องสมัครและไม่ต้องจ่าย",
+            "หลัง 28 ก.พ. จะกลับไปใช้ฟีเจอร์ฟรี ไดอารี่และสิ่งที่สร้างไว้ยังอยู่ครบ",
+            "ของขวัญปีใหม่ · ถึง 28 ก.พ."
+          ],
+          "listTitle": "ของขวัญปีใหม่ · ใช้ Harukan Plus ฟรีถึง 28 ก.พ."
+        },
+        "ar": {
+          "title": "Harukan Plus مجانًا\nحتى 28 فبراير",
+          "chip": "هدية العام الجديد · حتى 28 فبراير",
+          "sub": "بلا إعلانات، كل الميزات",
+          "body": "الرسم، وتجميع الصور، والكاميرا الصامتة، والعادات، والتصدير إلى PDF — كل ميزات Plus متاحة لك. لا تسجيل ولا دفع.",
+          "button": "عرض ميزات Plus",
+          "items": [
+            "الرسم، وتجميع الصور، والكاميرا الصامتة، والعادات، والتصدير إلى PDF — كل ميزات Plus متاحة لك. لا تسجيل ولا دفع.",
+            "بعد 28 فبراير تعود إلى الميزات المجانية، وتبقى يومياتك وكل ما أنشأته.",
+            "هدية العام الجديد · حتى 28 فبراير"
+          ],
+          "listTitle": "هدية العام الجديد · Harukan Plus مجانًا حتى 28 فبراير"
+        },
+        "tr": {
+          "title": "Harukan Plus\n28 Şubat’a kadar ücretsiz",
+          "chip": "Yeni yıl hediyesi · 28 Şubat’a kadar",
+          "sub": "Reklamsız, tüm özellikler",
+          "body": "Çizim, fotoğraf kolajı, sessiz kamera, alışkanlıklar, PDF dışa aktarma: tüm Plus özellikleri senin. Kayıt yok, ödeme yok.",
+          "button": "Plus özelliklerini gör",
+          "items": [
+            "Çizim, fotoğraf kolajı, sessiz kamera, alışkanlıklar, PDF dışa aktarma: tüm Plus özellikleri senin. Kayıt yok, ödeme yok.",
+            "28 Şubat’tan sonra ücretsiz özelliklere dönersin. Günlüklerin ve oluşturduğun her şey kalır.",
+            "Yeni yıl hediyesi · 28 Şubat’a kadar"
+          ],
+          "listTitle": "Yeni yıl hediyesi · Harukan Plus 28 Şubat’a kadar ücretsiz"
+        },
+        "de": {
+          "title": "Harukan Plus kostenlos\nbis 28. Februar",
+          "chip": "Neujahrsgeschenk · bis 28. Februar",
+          "sub": "Ohne Werbung, alle Funktionen",
+          "body": "Zeichnen, Fotocollagen, lautlose Kamera, Gewohnheiten, PDF-Export – alle Plus-Funktionen gehören dir. Keine Anmeldung, keine Zahlung.",
+          "button": "Plus-Funktionen ansehen",
+          "items": [
+            "Zeichnen, Fotocollagen, lautlose Kamera, Gewohnheiten, PDF-Export – alle Plus-Funktionen gehören dir. Keine Anmeldung, keine Zahlung.",
+            "Nach dem 28. Februar gelten wieder die kostenlosen Funktionen. Deine Tagebücher und alles, was du erstellt hast, bleiben.",
+            "Neujahrsgeschenk · bis 28. Februar"
+          ],
+          "listTitle": "Neujahrsgeschenk · Harukan Plus kostenlos bis 28. Februar"
+        },
+        "fr": {
+          "title": "Harukan Plus gratuit\njusqu’au 28 février",
+          "chip": "Cadeau du Nouvel An · jusqu’au 28 février",
+          "sub": "Sans publicité, toutes les fonctions",
+          "body": "Dessin, collages photo, appareil photo silencieux, habitudes, export PDF : toutes les fonctions Plus sont à vous. Aucune inscription, aucun paiement.",
+          "button": "Voir les fonctions Plus",
+          "items": [
+            "Dessin, collages photo, appareil photo silencieux, habitudes, export PDF : toutes les fonctions Plus sont à vous. Aucune inscription, aucun paiement.",
+            "Après le 28 février, vous revenez aux fonctions gratuites. Vos journaux et tout ce que vous avez créé restent.",
+            "Cadeau du Nouvel An · jusqu’au 28 février"
+          ],
+          "listTitle": "Cadeau du Nouvel An · Harukan Plus gratuit jusqu’au 28 février"
+        },
+        "nl": {
+          "title": "Harukan Plus gratis\ntot en met 28 februari",
+          "chip": "Nieuwjaarscadeau · tot 28 februari",
+          "sub": "Zonder advertenties, alle functies",
+          "body": "Tekenen, fotocollages, stille camera, gewoontes, PDF-export: alle Plus-functies zijn van jou. Niets aanmelden, niets betalen.",
+          "button": "Plus-functies bekijken",
+          "items": [
+            "Tekenen, fotocollages, stille camera, gewoontes, PDF-export: alle Plus-functies zijn van jou. Niets aanmelden, niets betalen.",
+            "Na 28 februari ga je terug naar de gratis functies. Je dagboeken en alles wat je maakte blijven bewaard.",
+            "Nieuwjaarscadeau · tot 28 februari"
+          ],
+          "listTitle": "Nieuwjaarscadeau · Harukan Plus gratis tot 28 februari"
+        },
+        "pl": {
+          "title": "Harukan Plus za darmo\ndo 28 lutego",
+          "chip": "Prezent noworoczny · do 28 lutego",
+          "sub": "Bez reklam, wszystkie funkcje",
+          "body": "Rysowanie, kolaże zdjęć, cichy aparat, nawyki, eksport do PDF – wszystkie funkcje Plus są Twoje. Bez zapisów i bez płatności.",
+          "button": "Zobacz funkcje Plus",
+          "items": [
+            "Rysowanie, kolaże zdjęć, cichy aparat, nawyki, eksport do PDF – wszystkie funkcje Plus są Twoje. Bez zapisów i bez płatności.",
+            "Po 28 lutego wracasz do darmowych funkcji. Twoje dzienniki i wszystko, co utworzysz, zostaje.",
+            "Prezent noworoczny · do 28 lutego"
+          ],
+          "listTitle": "Prezent noworoczny · Harukan Plus za darmo do 28 lutego"
+        },
+        "ro": {
+          "title": "Harukan Plus gratuit\npână pe 28 februarie",
+          "chip": "Cadou de Anul Nou · până pe 28 februarie",
+          "sub": "Fără reclame, toate funcțiile",
+          "body": "Desen, colaje foto, cameră silențioasă, obiceiuri, export PDF – toate funcțiile Plus sunt ale tale. Fără înscriere, fără plată.",
+          "button": "Vezi funcțiile Plus",
+          "items": [
+            "Desen, colaje foto, cameră silențioasă, obiceiuri, export PDF – toate funcțiile Plus sunt ale tale. Fără înscriere, fără plată.",
+            "După 28 februarie revii la funcțiile gratuite. Jurnalele tale și tot ce ai creat rămân.",
+            "Cadou de Anul Nou · până pe 28 februarie"
+          ],
+          "listTitle": "Cadou de Anul Nou · Harukan Plus gratuit până pe 28 februarie"
+        }
+      }
     },
-    "en": {
-     "title": "Thank you for\nspending 2026 with us",
-     "chip": "Year-end perk · until Jan 10",
-     "sub": "A gift for subscribers and lifetime members",
-     "body": "Use Memokan on PC, tablet and phone, ad-free and synced across your devices.",
-     "devices": [
-      "Phone",
-      "Tablet",
-      "PC"
-     ],
-     "button": "Get my Memokan perk",
-     "items": [
-      "A gift for subscribers and lifetime members — Use Memokan on PC, tablet and phone, ad-free and synced across your devices.",
-      "Tap [Get my Memokan perk] and your perk code is added automatically.",
-      "Year-end perk · until Jan 10"
-     ],
-     "listTitle": "Year-end perk · A Memokan gift for subscribers and lifetime members"
-    },
-    "ja": {
-     "title": "2026年、\n一年間ありがとうございました",
-     "chip": "年末特典 · 1月10日まで",
-     "sub": "サブスク・買い切り会員の皆さまへの贈り物",
-     "body": "PC・タブレット・スマホで使えるMemokanを、広告なし・端末間の同期つきでお使いいただけます。",
-     "devices": [
-      "スマホ",
-      "タブレット",
-      "PC"
-     ],
-     "button": "Memokan特典を受け取る",
-     "items": [
-      "サブスク・買い切り会員の皆さまへの贈り物 — PC・タブレット・スマホで使えるMemokanを、広告なし・端末間の同期つきでお使いいただけます。",
-      "［Memokan特典を受け取る］をタップすると、特典コードが自動で入ります。",
-      "年末特典 · 1月10日まで"
-     ],
-     "listTitle": "年末特典 · サブスク・買い切り会員へのMemokanの贈り物"
-    },
-    "zh": {
-     "title": "感谢你\n陪我们走过2026年",
-     "chip": "年末福利 · 截至1月10日",
-     "sub": "送给订阅和终身会员的礼物",
-     "body": "电脑、平板、手机都能用的 Memokan，现在可以无广告使用，还能在设备间同步。",
-     "devices": [
-      "手机",
-      "平板",
-      "电脑"
-     ],
-     "button": "领取 Memokan 福利",
-     "items": [
-      "送给订阅和终身会员的礼物 — 电脑、平板、手机都能用的 Memokan，现在可以无广告使用，还能在设备间同步。",
-      "点［领取 Memokan 福利］，福利代码会自动填入。",
-      "年末福利 · 截至1月10日"
-     ],
-     "listTitle": "年末福利 · 送给订阅和终身会员的 Memokan 礼物"
-    },
-    "es": {
-     "title": "Gracias por\nacompañarnos en 2026",
-     "chip": "Beneficio de fin de año · hasta el 10 de enero",
-     "sub": "Un regalo para suscriptores y miembros de por vida",
-     "body": "Usa Memokan en PC, tableta y móvil sin anuncios y con sincronización entre dispositivos.",
-     "devices": [
-      "Móvil",
-      "Tableta",
-      "PC"
-     ],
-     "button": "Obtener mi beneficio de Memokan",
-     "items": [
-      "Un regalo para suscriptores y miembros de por vida — Usa Memokan en PC, tableta y móvil sin anuncios y con sincronización entre dispositivos.",
-      "Toca [Obtener mi beneficio de Memokan] y tu código se añade solo.",
-      "Beneficio de fin de año · hasta el 10 de enero"
-     ],
-     "listTitle": "Beneficio de fin de año · Memokan de regalo para suscriptores y miembros de por vida"
-    },
-    "pt": {
-     "title": "Obrigado por\nestar com a gente em 2026",
-     "chip": "Benefício de fim de ano · até 10 de janeiro",
-     "sub": "Um presente para assinantes e membros vitalícios",
-     "body": "Use o Memokan no PC, tablet e celular, sem anúncios e com sincronização entre aparelhos.",
-     "devices": [
-      "Celular",
-      "Tablet",
-      "PC"
-     ],
-     "button": "Resgatar meu benefício Memokan",
-     "items": [
-      "Um presente para assinantes e membros vitalícios — Use o Memokan no PC, tablet e celular, sem anúncios e com sincronização entre aparelhos.",
-      "Toque em [Resgatar meu benefício Memokan] e o código entra sozinho.",
-      "Benefício de fim de ano · até 10 de janeiro"
-     ],
-     "listTitle": "Benefício de fim de ano · Memokan de presente para assinantes e membros vitalícios"
-    },
-    "th": {
-     "title": "ขอบคุณที่อยู่ด้วยกัน\nตลอดปี 2026",
-     "chip": "สิทธิพิเศษส่งท้ายปี · ถึง 10 ม.ค.",
-     "sub": "ของขวัญสำหรับผู้สมัครสมาชิกและสมาชิกตลอดชีพ",
-     "body": "ใช้ Memokan บน PC แท็บเล็ต และมือถือ แบบไม่มีโฆษณา พร้อมซิงค์ข้ามอุปกรณ์",
-     "devices": [
-      "มือถือ",
-      "แท็บเล็ต",
-      "PC"
-     ],
-     "button": "รับสิทธิพิเศษ Memokan",
-     "items": [
-      "ของขวัญสำหรับผู้สมัครสมาชิกและสมาชิกตลอดชีพ — ใช้ Memokan บน PC แท็บเล็ต และมือถือ แบบไม่มีโฆษณา พร้อมซิงค์ข้ามอุปกรณ์",
-      "แตะ [รับสิทธิพิเศษ Memokan] แล้วโค้ดสิทธิพิเศษจะใส่ให้อัตโนมัติ",
-      "สิทธิพิเศษส่งท้ายปี · ถึง 10 ม.ค."
-     ],
-     "listTitle": "สิทธิพิเศษส่งท้ายปี · ของขวัญ Memokan สำหรับผู้สมัครสมาชิกและสมาชิกตลอดชีพ"
-    },
-    "ar": {
-     "title": "شكرًا لأنك كنت معنا\nطوال عام 2026",
-     "chip": "مكافأة نهاية العام · حتى 10 يناير",
-     "sub": "هدية للمشتركين والأعضاء مدى الحياة",
-     "body": "استخدم Memokan على الكمبيوتر والجهاز اللوحي والهاتف بدون إعلانات، مع المزامنة بين أجهزتك.",
-     "devices": [
-      "الهاتف",
-      "الجهاز اللوحي",
-      "الكمبيوتر"
-     ],
-     "button": "احصل على مكافأة Memokan",
-     "items": [
-      "هدية للمشتركين والأعضاء مدى الحياة — استخدم Memokan على الكمبيوتر والجهاز اللوحي والهاتف بدون إعلانات، مع المزامنة بين أجهزتك.",
-      "اضغط [احصل على مكافأة Memokan] وسيُضاف رمز المكافأة تلقائيًا.",
-      "مكافأة نهاية العام · حتى 10 يناير"
-     ],
-     "listTitle": "مكافأة نهاية العام · هدية Memokan للمشتركين والأعضاء مدى الحياة"
-    },
-    "tr": {
-     "title": "2026’yı bizimle\ngeçirdiğin için teşekkürler",
-     "chip": "Yıl sonu avantajı · 10 Ocak’a kadar",
-     "sub": "Aboneler ve ömür boyu üyeler için bir hediye",
-     "body": "Memokan’ı PC, tablet ve telefonda reklamsız, cihazlar arası eşitlemeyle kullan.",
-     "devices": [
-      "Telefon",
-      "Tablet",
-      "PC"
-     ],
-     "button": "Memokan avantajımı al",
-     "items": [
-      "Aboneler ve ömür boyu üyeler için bir hediye — Memokan’ı PC, tablet ve telefonda reklamsız, cihazlar arası eşitlemeyle kullan.",
-      "[Memokan avantajımı al]’a dokun; avantaj kodun kendiliğinden girilir.",
-      "Yıl sonu avantajı · 10 Ocak’a kadar"
-     ],
-     "listTitle": "Yıl sonu avantajı · Abonelere ve ömür boyu üyelere Memokan hediyesi"
-    },
-    "de": {
-     "title": "Danke, dass du\n2026 mit uns warst",
-     "chip": "Jahresend-Vorteil · bis 10. Januar",
-     "sub": "Ein Geschenk für Abonnenten und Lifetime-Mitglieder",
-     "body": "Nutze Memokan auf PC, Tablet und Handy – werbefrei und mit Sync zwischen deinen Geräten.",
-     "devices": [
-      "Handy",
-      "Tablet",
-      "PC"
-     ],
-     "button": "Memokan-Vorteil holen",
-     "items": [
-      "Ein Geschenk für Abonnenten und Lifetime-Mitglieder — Nutze Memokan auf PC, Tablet und Handy – werbefrei und mit Sync zwischen deinen Geräten.",
-      "Tippe auf [Memokan-Vorteil holen], dann wird dein Code automatisch eingetragen.",
-      "Jahresend-Vorteil · bis 10. Januar"
-     ],
-     "listTitle": "Jahresend-Vorteil · Memokan als Geschenk für Abonnenten und Lifetime-Mitglieder"
-    },
-    "fr": {
-     "title": "Merci d’avoir passé\n2026 avec nous",
-     "chip": "Avantage de fin d’année · jusqu’au 10 janvier",
-     "sub": "Un cadeau pour les abonnés et les membres à vie",
-     "body": "Utilisez Memokan sur PC, tablette et téléphone, sans publicité et synchronisé entre vos appareils.",
-     "devices": [
-      "Téléphone",
-      "Tablette",
-      "PC"
-     ],
-     "button": "Obtenir mon avantage Memokan",
-     "items": [
-      "Un cadeau pour les abonnés et les membres à vie — Utilisez Memokan sur PC, tablette et téléphone, sans publicité et synchronisé entre vos appareils.",
-      "Touchez [Obtenir mon avantage Memokan] : votre code s’ajoute tout seul.",
-      "Avantage de fin d’année · jusqu’au 10 janvier"
-     ],
-     "listTitle": "Avantage de fin d’année · Memokan offert aux abonnés et membres à vie"
-    },
-    "nl": {
-     "title": "Bedankt dat je\n2026 met ons doorbracht",
-     "chip": "Eindejaarsvoordeel · tot 10 januari",
-     "sub": "Een cadeau voor abonnees en levenslange leden",
-     "body": "Gebruik Memokan op pc, tablet en telefoon, zonder advertenties en gesynchroniseerd tussen je apparaten.",
-     "devices": [
-      "Telefoon",
-      "Tablet",
-      "Pc"
-     ],
-     "button": "Mijn Memokan-voordeel ophalen",
-     "items": [
-      "Een cadeau voor abonnees en levenslange leden — Gebruik Memokan op pc, tablet en telefoon, zonder advertenties en gesynchroniseerd tussen je apparaten.",
-      "Tik op [Mijn Memokan-voordeel ophalen] en je code wordt vanzelf ingevuld.",
-      "Eindejaarsvoordeel · tot 10 januari"
-     ],
-     "listTitle": "Eindejaarsvoordeel · Memokan als cadeau voor abonnees en levenslange leden"
-    },
-    "pl": {
-     "title": "Dziękujemy za\nwspólny rok 2026",
-     "chip": "Bonus na koniec roku · do 10 stycznia",
-     "sub": "Prezent dla subskrybentów i członków dożywotnich",
-     "body": "Korzystaj z Memokan na komputerze, tablecie i telefonie bez reklam, z synchronizacją między urządzeniami.",
-     "devices": [
-      "Telefon",
-      "Tablet",
-      "Komputer"
-     ],
-     "button": "Odbierz bonus Memokan",
-     "items": [
-      "Prezent dla subskrybentów i członków dożywotnich — Korzystaj z Memokan na komputerze, tablecie i telefonie bez reklam, z synchronizacją między urządzeniami.",
-      "Stuknij [Odbierz bonus Memokan], a kod wpisze się sam.",
-      "Bonus na koniec roku · do 10 stycznia"
-     ],
-     "listTitle": "Bonus na koniec roku · Memokan w prezencie dla subskrybentów i członków dożywotnich"
-    },
-    "ro": {
-     "title": "Mulțumim că ai fost\ncu noi în 2026",
-     "chip": "Beneficiu de final de an · până la 10 ianuarie",
-     "sub": "Un cadou pentru abonați și membri pe viață",
-     "body": "Folosește Memokan pe PC, tabletă și telefon, fără reclame și sincronizat între dispozitive.",
-     "devices": [
-      "Telefon",
-      "Tabletă",
-      "PC"
-     ],
-     "button": "Obține beneficiul Memokan",
-     "items": [
-      "Un cadou pentru abonați și membri pe viață — Folosește Memokan pe PC, tabletă și telefon, fără reclame și sincronizat între dispozitive.",
-      "Atinge [Obține beneficiul Memokan], iar codul se adaugă singur.",
-      "Beneficiu de final de an · până la 10 ianuarie"
-     ],
-     "listTitle": "Beneficiu de final de an · Memokan cadou pentru abonați și membri pe viață"
+    {
+      "id": "fp2027-sub",
+      "date": "2026-12-21",
+      "start": "2026-12-21T07:38:24+09:00",
+      "end": "2027-02-28T23:59:59+09:00",
+      "who": [
+        "subpass"
+      ],
+      "list": true,
+      "action": "none",
+      "popup": {
+        "design": 4,
+        "every": 48,
+        "max": 3,
+        "newDays": 1
+      },
+      "text": {
+        "ko": {
+          "title": "2월 28일까지\n구독 요금 없이",
+          "chip": "새해 선물 · 구독 중인 분께",
+          "sub": "다음 결제일을 미뤄 드렸어요",
+          "body": "오늘부터 2월 28일까지의 날 수만큼 다음 결제일을 뒤로 미뤘어요. 그동안 플러스는 그대로 쓰시고, 요금은 나가지 않아요.",
+          "items": [
+            "오늘부터 2월 28일까지의 날 수만큼 다음 결제일을 뒤로 미뤘어요. 그동안 플러스는 그대로 쓰시고, 요금은 나가지 않아요.",
+            "바뀐 결제일은 Play 스토어 › 결제 및 정기 결제에서 볼 수 있어요. 따로 하실 일은 없어요.",
+            "새해 선물 · 구독 중인 분께"
+          ],
+          "listTitle": "새해 선물 · 구독 결제일을 미뤄 드렸어요"
+        },
+        "en": {
+          "title": "No subscription charge\nuntil Feb 28",
+          "chip": "New Year gift · for subscribers",
+          "sub": "We pushed back your next payment",
+          "body": "We moved your next payment date back by the number of days from today to Feb 28. Keep using Plus as usual — you won’t be charged for those days.",
+          "items": [
+            "We moved your next payment date back by the number of days from today to Feb 28. Keep using Plus as usual — you won’t be charged for those days.",
+            "You can see the new date in Play Store › Payments & subscriptions. There’s nothing you need to do.",
+            "New Year gift · for subscribers"
+          ],
+          "listTitle": "New Year gift · Your next payment was pushed back"
+        },
+        "ja": {
+          "title": "2月28日まで\nサブスク料金なし",
+          "chip": "新年の贈り物 · サブスク中の方へ",
+          "sub": "次回のお支払い日を延ばしました",
+          "body": "今日から2月28日までの日数分、次回のお支払い日を後ろにずらしました。その間もプラスはそのまま使えて、料金はかかりません。",
+          "items": [
+            "今日から2月28日までの日数分、次回のお支払い日を後ろにずらしました。その間もプラスはそのまま使えて、料金はかかりません。",
+            "新しいお支払い日は Play ストア › お支払いと定期購入 で確認できます。お手続きは不要です。",
+            "新年の贈り物 · サブスク中の方へ"
+          ],
+          "listTitle": "新年の贈り物 · 次回のお支払い日を延ばしました"
+        },
+        "zh": {
+          "title": "2月28日前\n订阅不扣费",
+          "chip": "新年礼物 · 送给订阅用户",
+          "sub": "下次扣费日已为你延后",
+          "body": "我们按今天到2月28日的天数，把你的下次扣费日往后延了。期间 Plus 照常使用，不会扣费。",
+          "items": [
+            "我们按今天到2月28日的天数，把你的下次扣费日往后延了。期间 Plus 照常使用，不会扣费。",
+            "新的扣费日可在 Play 商店 › 付款和订阅 中查看，你无需任何操作。",
+            "新年礼物 · 送给订阅用户"
+          ],
+          "listTitle": "新年礼物 · 下次扣费日已延后"
+        },
+        "es": {
+          "title": "Sin cobro de suscripción\nhasta el 28 de febrero",
+          "chip": "Regalo de Año Nuevo · para suscriptores",
+          "sub": "Aplazamos tu próximo pago",
+          "body": "Movimos tu próxima fecha de pago tantos días como hay de hoy al 28 de febrero. Sigue usando Plus como siempre; no se te cobrará por esos días.",
+          "items": [
+            "Movimos tu próxima fecha de pago tantos días como hay de hoy al 28 de febrero. Sigue usando Plus como siempre; no se te cobrará por esos días.",
+            "Puedes ver la nueva fecha en Play Store › Pagos y suscripciones. No tienes que hacer nada.",
+            "Regalo de Año Nuevo · para suscriptores"
+          ],
+          "listTitle": "Regalo de Año Nuevo · Aplazamos tu próximo pago"
+        },
+        "pt": {
+          "title": "Sem cobrança da assinatura\naté 28 de fevereiro",
+          "chip": "Presente de Ano Novo · para assinantes",
+          "sub": "Adiamos seu próximo pagamento",
+          "body": "Adiamos sua próxima data de pagamento pelo número de dias de hoje até 28 de fevereiro. Continue usando o Plus normalmente; esses dias não serão cobrados.",
+          "items": [
+            "Adiamos sua próxima data de pagamento pelo número de dias de hoje até 28 de fevereiro. Continue usando o Plus normalmente; esses dias não serão cobrados.",
+            "Veja a nova data em Play Store › Pagamentos e assinaturas. Você não precisa fazer nada.",
+            "Presente de Ano Novo · para assinantes"
+          ],
+          "listTitle": "Presente de Ano Novo · Adiamos seu próximo pagamento"
+        },
+        "th": {
+          "title": "ไม่มีค่าสมาชิก\nถึง 28 ก.พ.",
+          "chip": "ของขวัญปีใหม่ · สำหรับผู้สมัครสมาชิก",
+          "sub": "เลื่อนวันชำระเงินครั้งถัดไปให้แล้ว",
+          "body": "เราเลื่อนวันชำระเงินครั้งถัดไปออกไปตามจำนวนวันจากวันนี้ถึง 28 ก.พ. ใช้ Plus ได้ตามปกติ และไม่มีการเรียกเก็บเงินในช่วงนั้น",
+          "items": [
+            "เราเลื่อนวันชำระเงินครั้งถัดไปออกไปตามจำนวนวันจากวันนี้ถึง 28 ก.พ. ใช้ Plus ได้ตามปกติ และไม่มีการเรียกเก็บเงินในช่วงนั้น",
+            "ดูวันชำระเงินใหม่ได้ที่ Play Store › การชำระเงินและการสมัครใช้บริการ ไม่ต้องทำอะไรเพิ่ม",
+            "ของขวัญปีใหม่ · สำหรับผู้สมัครสมาชิก"
+          ],
+          "listTitle": "ของขวัญปีใหม่ · เลื่อนวันชำระเงินครั้งถัดไปให้แล้ว"
+        },
+        "ar": {
+          "title": "بلا رسوم اشتراك\nحتى 28 فبراير",
+          "chip": "هدية العام الجديد · للمشتركين",
+          "sub": "أجّلنا موعد دفعتك القادمة",
+          "body": "أجّلنا موعد دفعتك القادمة بعدد الأيام من اليوم حتى 28 فبراير. استمر في استخدام Plus كالمعتاد، ولن تُحاسَب عن هذه الأيام.",
+          "items": [
+            "أجّلنا موعد دفعتك القادمة بعدد الأيام من اليوم حتى 28 فبراير. استمر في استخدام Plus كالمعتاد، ولن تُحاسَب عن هذه الأيام.",
+            "يمكنك رؤية الموعد الجديد في Play Store › الدفعات والاشتراكات. لا تحتاج إلى فعل أي شيء.",
+            "هدية العام الجديد · للمشتركين"
+          ],
+          "listTitle": "هدية العام الجديد · أجّلنا موعد دفعتك القادمة"
+        },
+        "tr": {
+          "title": "28 Şubat’a kadar\nabonelik ücreti yok",
+          "chip": "Yeni yıl hediyesi · abonelere",
+          "sub": "Sonraki ödemeni erteledik",
+          "body": "Sonraki ödeme tarihini bugünden 28 Şubat’a kadar olan gün sayısı kadar ileri aldık. Plus’ı her zamanki gibi kullan; bu günler için ücret alınmaz.",
+          "items": [
+            "Sonraki ödeme tarihini bugünden 28 Şubat’a kadar olan gün sayısı kadar ileri aldık. Plus’ı her zamanki gibi kullan; bu günler için ücret alınmaz.",
+            "Yeni tarihi Play Store › Ödemeler ve abonelikler bölümünde görebilirsin. Yapman gereken bir şey yok.",
+            "Yeni yıl hediyesi · abonelere"
+          ],
+          "listTitle": "Yeni yıl hediyesi · Sonraki ödemeni erteledik"
+        },
+        "de": {
+          "title": "Keine Abogebühr\nbis 28. Februar",
+          "chip": "Neujahrsgeschenk · für Abonnenten",
+          "sub": "Deine nächste Zahlung ist verschoben",
+          "body": "Wir haben dein nächstes Zahlungsdatum um die Tage von heute bis zum 28. Februar nach hinten verschoben. Nutze Plus wie gewohnt – für diese Tage wird nichts berechnet.",
+          "items": [
+            "Wir haben dein nächstes Zahlungsdatum um die Tage von heute bis zum 28. Februar nach hinten verschoben. Nutze Plus wie gewohnt – für diese Tage wird nichts berechnet.",
+            "Das neue Datum siehst du im Play Store › Zahlungen und Abos. Du musst nichts tun.",
+            "Neujahrsgeschenk · für Abonnenten"
+          ],
+          "listTitle": "Neujahrsgeschenk · Deine nächste Zahlung ist verschoben"
+        },
+        "fr": {
+          "title": "Pas de frais d’abonnement\njusqu’au 28 février",
+          "chip": "Cadeau du Nouvel An · pour les abonnés",
+          "sub": "Votre prochain paiement est reporté",
+          "body": "Nous avons reporté votre prochaine date de paiement du nombre de jours entre aujourd’hui et le 28 février. Continuez à utiliser Plus normalement : ces jours ne vous seront pas facturés.",
+          "items": [
+            "Nous avons reporté votre prochaine date de paiement du nombre de jours entre aujourd’hui et le 28 février. Continuez à utiliser Plus normalement : ces jours ne vous seront pas facturés.",
+            "Vous verrez la nouvelle date dans Play Store › Paiements et abonnements. Vous n’avez rien à faire.",
+            "Cadeau du Nouvel An · pour les abonnés"
+          ],
+          "listTitle": "Cadeau du Nouvel An · Votre prochain paiement est reporté"
+        },
+        "nl": {
+          "title": "Geen abonnementskosten\ntot en met 28 februari",
+          "chip": "Nieuwjaarscadeau · voor abonnees",
+          "sub": "Je volgende betaling is uitgesteld",
+          "body": "We hebben je volgende betaaldatum verschoven met het aantal dagen van vandaag tot 28 februari. Gebruik Plus gewoon verder; voor die dagen betaal je niets.",
+          "items": [
+            "We hebben je volgende betaaldatum verschoven met het aantal dagen van vandaag tot 28 februari. Gebruik Plus gewoon verder; voor die dagen betaal je niets.",
+            "Je ziet de nieuwe datum in Play Store › Betalingen en abonnementen. Je hoeft niets te doen.",
+            "Nieuwjaarscadeau · voor abonnees"
+          ],
+          "listTitle": "Nieuwjaarscadeau · Je volgende betaling is uitgesteld"
+        },
+        "pl": {
+          "title": "Bez opłaty za subskrypcję\ndo 28 lutego",
+          "chip": "Prezent noworoczny · dla subskrybentów",
+          "sub": "Przesunęliśmy Twoją następną płatność",
+          "body": "Przesunęliśmy datę następnej płatności o tyle dni, ile zostało od dziś do 28 lutego. Korzystaj z Plus jak zwykle – za te dni nie zapłacisz.",
+          "items": [
+            "Przesunęliśmy datę następnej płatności o tyle dni, ile zostało od dziś do 28 lutego. Korzystaj z Plus jak zwykle – za te dni nie zapłacisz.",
+            "Nową datę zobaczysz w Sklep Play › Płatności i subskrypcje. Nie musisz nic robić.",
+            "Prezent noworoczny · dla subskrybentów"
+          ],
+          "listTitle": "Prezent noworoczny · Przesunęliśmy Twoją następną płatność"
+        },
+        "ro": {
+          "title": "Fără taxă de abonament\npână pe 28 februarie",
+          "chip": "Cadou de Anul Nou · pentru abonați",
+          "sub": "Am amânat următoarea ta plată",
+          "body": "Am mutat data următoarei plăți cu numărul de zile de azi până pe 28 februarie. Folosește Plus ca de obicei; nu plătești pentru aceste zile.",
+          "items": [
+            "Am mutat data următoarei plăți cu numărul de zile de azi până pe 28 februarie. Folosește Plus ca de obicei; nu plătești pentru aceste zile.",
+            "Vezi noua dată în Magazin Play › Plăți și abonamente. Nu trebuie să faci nimic.",
+            "Cadou de Anul Nou · pentru abonați"
+          ],
+          "listTitle": "Cadou de Anul Nou · Am amânat următoarea ta plată"
+        }
+      }
     }
-   }
-  }
- ]
+  ]
 }
